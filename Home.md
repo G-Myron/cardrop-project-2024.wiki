@@ -4,7 +4,7 @@ This is the final project for the 4th year Computer Engineering class on "Web pr
 
 It is a web app for car rental and online booking.
 
-The app is deployed on [cardrop.onrender.com](https://cardrop.onrender.com), but you can [install and run it localy](https://github.com/G-Myron/cardrop-project-2024/wiki/How-to-install).
+The app is deployed on [cardrop.onrender.com](https://cardrop.onrender.com) (the first request may delay up to 1 minute), but you can [install and run it localy](https://github.com/G-Myron/cardrop-project-2024/wiki/How-to-install).
 
 ### Pre-created test users:
 Simple user (email - password):

@@ -7,4 +7,4 @@
 * `npm run dev` (dev mode)
 * `npm start` (prod mode)
 
-
+### To initialize the database run in the root folder `node .\config\initializeDb.js`

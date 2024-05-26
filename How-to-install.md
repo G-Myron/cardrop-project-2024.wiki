@@ -2,7 +2,7 @@
 
 * `git clone https://github.com/G-Myron/cardrop-project-2024.git`
 * `cd cardrop-project-2024`
-* add a .env file containing the [environment variables](https://github.com/G-Myron/cardrop-project-2024/wiki/Environment-variables)
+* add a .env file containing the **environment variables** (for security issues, they are not added in this wiki, but they can be found in the submitted files of the project)
 * `npm i`
 * `npm run dev` (dev mode)
 * `npm start` (prod mode)
